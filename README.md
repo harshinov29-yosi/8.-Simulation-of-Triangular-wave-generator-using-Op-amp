@@ -1,11 +1,15 @@
 # 8.-Simulation-of-Triangular-wave-generator-using-Op-amp
+
 **Aim:**
+
 To Simulate Triangular-wave-generator using Op-amp
 
 **SOFTWARE REQUIRED:**
+
  LT-Spice	
 
 **PROCEDURE:**
+
 •	Double click on LT-Spice icon.
 •	New schematic window open.
 •	Pick and paste the required component from the library and draw the circuit diagram .
@@ -15,6 +19,7 @@ To Simulate Triangular-wave-generator using Op-amp
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
  
 **CIRCUIT DIAGRAM**
+
 <img width="532" height="278" alt="image" src="https://github.com/user-attachments/assets/802eb948-a3a6-48b6-a189-2c53384299d4" />
 
 **Output waveform**
@@ -22,4 +27,5 @@ To Simulate Triangular-wave-generator using Op-amp
 <img width="1447" height="427" alt="image" src="https://github.com/user-attachments/assets/dfe43d8f-7b77-4514-90e1-4a42c4bee008" />
 
 **RESULT:**
+
 Thus a  Simulation of  Triangular-wave-generator using Op-amp IC 741 was done.
