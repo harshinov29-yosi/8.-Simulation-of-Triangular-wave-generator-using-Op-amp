@@ -18,11 +18,11 @@ To Simulate Triangular-wave-generator using Op-amp
 •	Click on the run option ->click advanced open ->select Ac analysis->enter the amplitude time delay stop time value.
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
  
-**CIRCUIT DIAGRAM**
+**CIRCUIT DIAGRAM:**
 
 <img width="532" height="278" alt="image" src="https://github.com/user-attachments/assets/802eb948-a3a6-48b6-a189-2c53384299d4" />
 
-**OUTPUT WAVEFORM**
+**OUTPUT WAVEFORM:**
 
 <img width="1447" height="427" alt="image" src="https://github.com/user-attachments/assets/dfe43d8f-7b77-4514-90e1-4a42c4bee008" />
 
